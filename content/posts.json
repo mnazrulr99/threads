@@ -248,7 +248,7 @@
   },
   {
     "id": "p27",
-    "scheduled_at": "2026-12-04T21:00:00+08:00",
+    "scheduled_at": "2026-12-15T21:00:00+08:00",
     "topic_tag": "edit video",
     "text": "Pakej edit video bulan Disember 🎬\n\n• 1 video: RM25\n• 3 video: RM70\n• 5 video: RM115\n• 10 video: RM230\n\nSesuai untuk stok content 12.12 & hujung tahun 🔥\nBoleh DM saya 📩",
     "video_url": "",
@@ -344,5 +344,15 @@
     "video_url": "",
     "image_url": "",
     "require_media": false
+  },
+  {
+    "id": "p38",
+    "scheduled_at": "2026-12-04T17:00:00+08:00",
+    "topic_tag": "edit video",
+    "text": "Client minta tolong edit video assignment group,\nlepas siap dia cakap \"Puas hati sangat\" 🥹🤍\n\nUntuk pelajar yang ada assignment video\ntapi tak sempat nak edit sebab banyak lagi kerja lain,\nserahkan pada saya 🎬📚\n\nAssignment, presentation, projek group: semua boleh.\nRM25/vid (bawah 1 minit) · Boleh DM saya 📩",
+    "video_url": "",
+    "image_url": "",
+    "require_media": false,
+    "nota": "Promosi video assignment"
   }
 ]
